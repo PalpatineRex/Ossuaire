@@ -12,7 +12,7 @@ A monk, a lantern, specters. Brother Anselme, last monk of the abbey, goes down 
 |---|---|
 | Genre | Arcade maze game, one player |
 | Platforms | Windows · Linux · Android · Mega Drive (cartridge image) |
-| Price | Free demo up to the first guardian, one purchase for the full game |
+| Price | itch.io: one purchase for the full game · Google Play (coming soon): free demo up to the first guardian, then one purchase |
 | Language | French |
 | Status | **Available on [itch.io](https://blancroc.itch.io/ossuaire)** · Google Play coming soon |
 

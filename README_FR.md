@@ -12,7 +12,7 @@ Un moine, une lanterne, des spectres. Frère Anselme, dernier moine de l'abbaye,
 |---|---|
 | Genre | Jeu d'arcade en labyrinthe, un joueur |
 | Plateformes | Windows · Linux · Android · Mega Drive (image de cartouche) |
-| Prix | Démo gratuite jusqu'au premier gardien, un seul achat pour le jeu complet |
+| Prix | itch.io : un seul achat pour le jeu complet · Google Play (bientôt) : démo gratuite jusqu'au premier gardien, puis un seul achat |
 | Langue | Français |
 | État | **Disponible sur [itch.io](https://blancroc.itch.io/ossuaire)** · Google Play bientôt |
 
