@@ -14,7 +14,7 @@ A monk, a lantern, specters. Brother Anselme, last monk of the abbey, goes down 
 | Platforms | Windows · Linux · Android · Mega Drive (cartridge image) |
 | Price | Free demo up to the first guardian, one purchase for the full game |
 | Language | French |
-| Status | Coming soon on itch.io and Google Play |
+| Status | **Available on [itch.io](https://blancroc.itch.io/ossuaire)** · Google Play coming soon |
 
 <p align="center">
 <img src="docs/04_crypte_frayeur.png" alt="A crypt, with the specters frightened" width="425">

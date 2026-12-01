@@ -14,7 +14,7 @@ Un moine, une lanterne, des spectres. Frère Anselme, dernier moine de l'abbaye,
 | Plateformes | Windows · Linux · Android · Mega Drive (image de cartouche) |
 | Prix | Démo gratuite jusqu'au premier gardien, un seul achat pour le jeu complet |
 | Langue | Français |
-| État | Bientôt sur itch.io et Google Play |
+| État | **Disponible sur [itch.io](https://blancroc.itch.io/ossuaire)** · Google Play bientôt |
 
 <p align="center">
 <img src="docs/04_crypte_frayeur.png" alt="Une crypte, les spectres effrayés" width="425">
