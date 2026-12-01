@@ -17,7 +17,7 @@ A monk, a lantern, specters. Brother Anselme, last monk of the abbey, goes down 
 | Status | **Available on [itch.io](https://blancroc.itch.io/ossuaire)** · Google Play coming soon |
 
 <p align="center">
-<img src="docs/04_crypte_frayeur.png" alt="A crypt, with the specters frightened" width="425">
+<img src="docs/04_crypte_frayeur.png" alt="A crypt of the first world" width="425">
 <img src="docs/05_caves.png" alt="The Cellars" width="425">
 </p>
 

@@ -17,7 +17,7 @@ Un moine, une lanterne, des spectres. Frère Anselme, dernier moine de l'abbaye,
 | État | **Disponible sur [itch.io](https://blancroc.itch.io/ossuaire)** · Google Play bientôt |
 
 <p align="center">
-<img src="docs/04_crypte_frayeur.png" alt="Une crypte, les spectres effrayés" width="425">
+<img src="docs/04_crypte_frayeur.png" alt="Une crypte du premier monde" width="425">
 <img src="docs/05_caves.png" alt="Les Caves" width="425">
 </p>
 
