@@ -40,6 +40,18 @@ Un moine, une lanterne, des spectres. Frère Anselme, dernier moine de l'abbaye,
 
 Une notice façon années 90, 16 pages, sans rien dévoiler, est livrée avec le jeu.
 
+## La bande originale
+
+<p align="center"><img src="docs/06_album.jpg" alt="Le Chant d'en bas, la bande originale" width="760"></p>
+
+**Le Chant d'en bas** : 11 titres, 34 minutes de dungeon synth, en MP3 et en FLAC, avec un livret illustré de 16 pages. Livrée avec le jeu. [Écouter un extrait](https://blancroc.com/ossuaire/?lang=fr#bonus)
+
+## À imprimer
+
+<p align="center"><img src="docs/07_a_imprimer.jpg" alt="Jaquettes, notice, étiquette et coque de cassette" width="760"></p>
+
+Étiquette de cartouche, jaquette de boîtier, notice, livret et fond de boîtier CD, jaquette de cassette et coque à peindre : chaque pièce existe pour une imprimante de maison et pour un imprimeur, avec un guide d'impression.
+
 ## À propos de ce dépôt
 
 Ce dépôt contient la présentation d'Ossuaire. Le code source n'est pas public, et les fichiers du jeu et sa notice ne sont pas ici.

@@ -40,6 +40,18 @@ A monk, a lantern, specters. Brother Anselme, last monk of the abbey, goes down 
 
 A manual in the style of the nineties, 16 pages, without spoilers, comes with the game.
 
+## The soundtrack
+
+<p align="center"><img src="docs/06_album.jpg" alt="Le Chant d'en bas, the soundtrack" width="760"></p>
+
+**Le Chant d'en bas** ("The Song from Below"): 11 tracks, 34 minutes of dungeon synth, in MP3 and FLAC, with a 16-page illustrated booklet. It comes with the game. [Listen to an excerpt](https://blancroc.com/ossuaire/?lang=en#bonus)
+
+## To print
+
+<p align="center"><img src="docs/07_a_imprimer.jpg" alt="Covers, manual, label and cassette shell" width="760"></p>
+
+Cartridge label, box cover, manual, CD booklet and tray card, cassette inlay and a shell to paint: each piece comes for a home printer and for a print shop, with a printing guide.
+
 ## About this repository
 
 This repository holds the presentation of Ossuaire. The source code is not public, and the game files and manual are not here.
